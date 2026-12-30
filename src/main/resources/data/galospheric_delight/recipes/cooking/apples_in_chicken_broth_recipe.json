@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "galospheric_delight:apple_in_salted_caramel"
+    },
+    {
+      "item": "galospheric_delight:apple_in_salted_caramel"
+    },
+    {
+      "item": "minecraft:chicken"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "galospheric_delight:apples_in_chicken_broth"
+  },
+  "container": {
+    "item": "minecraft:bowl"
+  }
+}

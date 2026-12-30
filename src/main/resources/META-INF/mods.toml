@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+[[mods]]
+modId="galospheric_delight"
+version="${version}"
+displayName="Galospheric Delight (unofficial 1.19.2 port)"
+logoFile="logo.png"
+authors="Nub5s, Cucuber, Rofoo"
+credits="Port to 1.19.2: Retried"
+displayURL="https://modrinth.com/mod/galospheric-delight"
+description='''Adds compatibility between Galosphere and Farmer's Delight. Unofficial port of Galospheric Delight 6.42 for 1.20.1.'''
+[[dependencies.galospheric_delight]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.galospheric_delight]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2]"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.galospheric_delight]]
+    modId="galosphere"
+    mandatory=true
+    versionRange="[1.19.2-1.3.0,)"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.galospheric_delight]]
+    modId="farmersdelight"
+    mandatory=true
+    versionRange="[1.19.2-1.2.3,)"
+    ordering="AFTER"
+    side="BOTH"

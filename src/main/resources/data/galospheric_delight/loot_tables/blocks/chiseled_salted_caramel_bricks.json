@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "galospheric_delight:blocks/chiseled_salted_caramel_bricks",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "galospheric_delight:chiseled_salted_caramel_bricks"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "galosphere:lumiere_shard"
+    }
+  ],
+  "result": [
+    {
+      "count": 1,
+      "item": "galospheric_delight:lumiere_dust"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/hammer"
+  }
+}

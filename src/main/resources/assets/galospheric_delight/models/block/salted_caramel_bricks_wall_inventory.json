@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "galospheric_delight:block/salted_caramel_bricks",
+    "particle": "galospheric_delight:block/salted_caramel_bricks"
+  },
+  "render_type": "cutout_mipped"
+}

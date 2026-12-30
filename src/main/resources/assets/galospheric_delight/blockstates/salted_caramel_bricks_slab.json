@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "galospheric_delight:block/salted_caramel_bricks_slab"
+    },
+    "type=top": {
+      "model": "galospheric_delight:block/salted_caramel_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "galospheric_delight:block/salted_caramel_bricks_slab_full"
+    }
+  }
+}

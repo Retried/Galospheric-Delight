@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "galospheric_delight:pink_salt_dust"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "galosphere:lichen_cordyceps"
+    }
+  ],
+  "result": {
+    "item": "galospheric_delight:membranburger"
+  }
+}

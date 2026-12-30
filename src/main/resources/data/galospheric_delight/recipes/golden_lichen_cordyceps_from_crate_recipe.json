@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "galospheric_delight:golden_lichen_cordyceps_crate"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "galosphere:golden_lichen_cordyceps"
+  }
+}

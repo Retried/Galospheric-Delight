@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "galospheric_delight:cave_pizza"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "galospheric_delight:cave_pizza_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

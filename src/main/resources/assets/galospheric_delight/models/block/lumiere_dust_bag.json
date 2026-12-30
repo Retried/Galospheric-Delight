@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "galospheric_delight:block/lumiere_dust_bag_bottom",
+    "east": "galospheric_delight:block/lumiere_dust_bag_side",
+    "north": "galospheric_delight:block/lumiere_dust_bag_side_tied",
+    "particle": "galospheric_delight:item/lumiere_dust",
+    "south": "galospheric_delight:block/lumiere_dust_bag_side_tied",
+    "up": "galospheric_delight:block/lumiere_dust_bag_top",
+    "west": "galospheric_delight:block/lumiere_dust_bag_side"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZOV",
+    " # ",
+    "DDD"
+  ],
+  "key": {
+    "Z": {
+      "item": "galosphere:lichen_roots"
+    },
+    "O": {
+      "item": "galospheric_delight:azalea_petals"
+    },
+    "V": {
+      "item": "galospheric_delight:pink_salt_dust"
+    },
+    "#": {
+      "item": "galospheric_delight:specterpillar_sauce"
+    },
+    "D": {
+      "tag": "forge:crops/wheat"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:cave_pizza"
+  }
+}

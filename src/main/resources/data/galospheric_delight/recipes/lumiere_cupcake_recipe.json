@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "item": "galospheric_delight:lumiere_dust"
+    },
+    "Y": {
+      "tag": "forge:milk"
+    },
+    "Z": {
+      "item": "galosphere:lichen_cordyceps"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:lumiere_cupcake"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "VO ",
+    "GZ "
+  ],
+  "key": {
+    "Z": {
+      "item": "minecraft:stick"
+    },
+    "O": {
+      "item": "galosphere:lichen_cordyceps"
+    },
+    "V": {
+      "item": "galosphere:lichen_roots"
+    },
+    "G": {
+      "item": "galospheric_delight:specterpillar"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:cave_barbecue_stick"
+  }
+}

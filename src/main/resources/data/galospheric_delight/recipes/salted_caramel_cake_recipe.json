@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZZZ",
+    "Y#Y",
+    "VVV"
+  ],
+  "key": {
+    "Z": {
+      "item": "galospheric_delight:salted_caramel"
+    },
+    "Y": {
+      "tag": "forge:crops/carrot"
+    },
+    "V": {
+      "tag": "forge:crops/wheat"
+    },
+    "#": {
+      "tag": "forge:eggs"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:salted_caramel_cake"
+  }
+}

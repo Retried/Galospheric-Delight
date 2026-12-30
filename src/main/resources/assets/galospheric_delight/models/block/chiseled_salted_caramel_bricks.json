@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "particle": "galospheric_delight:block/chiseled_salted_caramel_bricks_side",
+    "down": "galospheric_delight:block/chiseled_salted_caramel_bricks_top",
+    "up": "galospheric_delight:block/chiseled_salted_caramel_bricks_top",
+    "side": "galospheric_delight:block/chiseled_salted_caramel_bricks_side"
+  }
+}

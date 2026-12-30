@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ZZZ",
+    "YYY",
+    "XVX"
+  ],
+  "key": {
+    "X": {
+      "item": "galospheric_delight:lumiere_dust"
+    },
+    "Y": {
+      "tag": "forge:milk"
+    },
+    "Z": {
+      "item": "minecraft:glow_berries"
+    },
+    "V": {
+      "item": "farmersdelight:pie_crust"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:lumiere_pie"
+  }
+}

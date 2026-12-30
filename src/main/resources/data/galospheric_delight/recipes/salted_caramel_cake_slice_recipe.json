@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    },
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    },
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    },
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    },
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    },
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    },
+    {
+      "item": "galospheric_delight:salted_caramel_cake_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "galospheric_delight:salted_caramel_cake"
+  }
+}

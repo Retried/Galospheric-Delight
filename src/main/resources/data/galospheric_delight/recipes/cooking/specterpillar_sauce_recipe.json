@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "galospheric_delight:specterpillar"
+    },
+    {
+      "item": "galospheric_delight:specterpillar"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "galospheric_delight:specterpillar_sauce"
+  },
+  "container": {
+    "item": "minecraft:bowl"
+  }
+}

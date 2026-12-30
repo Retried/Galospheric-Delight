@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "farmersdelight:vanilla_crates_enabled"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "galosphere:lichen_cordyceps"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:lichen_cordyceps_crate"
+  }
+}

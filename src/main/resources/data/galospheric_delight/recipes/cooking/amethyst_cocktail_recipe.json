@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "galospheric_delight:amethyst_dust"
+    },
+    {
+      "item": "galospheric_delight:azalea_petals"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "galospheric_delight:amethyst_cocktail"
+  },
+  "container": {
+    "item": "minecraft:glass_bottle"
+  }
+}

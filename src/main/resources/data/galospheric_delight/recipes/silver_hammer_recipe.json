@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " X ",
+    " Y ",
+    " Z "
+  ],
+  "key": {
+    "X": {
+      "tag": "forge:ingots/silver"
+    },
+    "Y": {
+      "tag": "forge:nuggets/silver"
+    },
+    "Z": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:silver_hammer"
+  }
+}

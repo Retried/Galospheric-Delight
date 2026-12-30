@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "galospheric_delight:block/salted_caramel_bricks"
+  }
+}

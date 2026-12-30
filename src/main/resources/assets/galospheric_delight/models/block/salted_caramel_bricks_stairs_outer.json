@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "galospheric_delight:block/salted_caramel_bricks",
+    "top": "galospheric_delight:block/salted_caramel_bricks",
+    "side": "galospheric_delight:block/salted_caramel_bricks"
+  },
+  "render_type": "cutout_mipped"
+}

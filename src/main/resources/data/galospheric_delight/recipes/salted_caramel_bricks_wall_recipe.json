@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "galospheric_delight:salted_caramel_bricks"
+    }
+  },
+  "result": {
+    "count": 6,
+    "item": "galospheric_delight:salted_caramel_bricks_wall"
+  }
+}

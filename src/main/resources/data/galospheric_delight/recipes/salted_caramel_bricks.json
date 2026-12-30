@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "ZZ ",
+    "ZZ "
+  ],
+  "key": {
+    "Z": {
+      "item": "galospheric_delight:salted_caramel"
+    }
+  },
+  "result": {
+    "item": "galospheric_delight:salted_caramel_bricks"
+  }
+}

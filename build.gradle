@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.+'
+}
+version = '1.19.2-6.42.2'
+group = 'ru.nub5s'
+base.archivesName = 'galospheric_delight'
+minecraft { mappings channel: 'official', version: '1.19.2' }
+repositories {
+    maven { url = 'https://maven.minecraftforge.net/' }
+    maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+}
+// Compiled against only. None of these files are packaged.
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.19.2-43.5.2'
+    compileOnly fg.deobf('maven.modrinth:farmers-delight:rFTKVUtq')
+    compileOnly fg.deobf('maven.modrinth:galosphere:lnBzxe5j')
+    compileOnly fg.deobf('curse.maven:jei-238222:9827133')
+}
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/mods.toml') { expand version: project.version }
+}
+compileJava { options.encoding = 'UTF-8'; options.release = 17 }
+jar {
+    from('LICENSE') { rename { 'LICENSE_galospheric_delight' } }
+    manifest.attributes('Implementation-Version': project.version)
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    finalizedBy 'reobfJar'
+}

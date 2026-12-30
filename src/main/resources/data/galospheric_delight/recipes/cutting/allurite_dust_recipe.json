@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "galosphere:allurite_shard"
+    }
+  ],
+  "result": [
+    {
+      "count": 1,
+      "item": "galospheric_delight:allurite_dust"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/hammer"
+  }
+}

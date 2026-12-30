@@ -1,0 +1,9 @@
+{
+    "parent": "minecraft:block/cake",
+    "textures": {
+        "particle": "galospheric_delight:block/salted_caramel_cake_side",
+        "bottom": "galospheric_delight:block/salted_caramel_cake_bottom",
+        "top": "galospheric_delight:block/salted_caramel_cake_top",
+        "side": "galospheric_delight:block/salted_caramel_cake_side"
+    }
+}

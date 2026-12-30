@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "galospheric_delight:salted_caramel_bricks"
+  },
+  "result": "galospheric_delight:salted_caramel_bricks_wall"
+}

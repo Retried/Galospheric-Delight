@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "galospheric_delight:amethyst_dust"
+    },
+    {
+      "item": "minecraft:apple"
+    },
+    {
+      "tag": "forge:berries"
+    },
+    {
+      "item": "minecraft:melon_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "galospheric_delight:fruits_in_amethyst_dust"
+  }
+}
