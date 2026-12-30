@@ -37,6 +37,8 @@ When you replace the older add-on *Galosphere Delight* with this mod, its 19 ite
 
 With JDK 17: `./gradlew build`. The jar is written to `build/libs`.
 
+GitHub Actions builds every push. To publish a release, change `version` in `build.gradle` and push to `main`: a version without a release gets one automatically.
+
 ## License
 
 [MIT](LICENSE), the same as the original.
